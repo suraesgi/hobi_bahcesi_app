@@ -1,16 +1,21 @@
-# hobi_bahcesi_app
+# Hobi Bahçesi Kiralama ve Hizmet Sistemi
 
-A new Flutter project.
+Uygulama Adı: Hobi Bahçesi Kiralama ve Hizmet Sistemi
+Öğrenci Adı Soyadı: [Emine Şura Eşgi]
+Öğrenci Numarası: [243301071]
 
-## Getting Started
+Test Hesabı Bilgileri
+Uygulamayı doğrudan test edebilmeniz için hazır kullanıcı bilgileri:
+1. Bahçe Sahibi Hesabı
+E-posta: suraesgi@gmail.com
+Şifre: 123456
 
-This project is a starting point for a Flutter application.
+2. Müşteri Hesabı
+E-posta: fatmaaydin@gmail.com
+Şifre: 123456
 
-A few resources to get you started if this is your first Flutter project:
+Kullanılan Paketler
+- supabase_flutter: Veritabanı ve kullanıcı işlemleri için.
+- cupertino_icons: İkonlar için.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Ekran Görüntüleri
